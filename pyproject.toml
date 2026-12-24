@@ -1,13 +1,14 @@
 [project]
 name = "opscore"
 version = "0.1.0"
-description = "Deterministic 3-way invoice and PO reconcilation engine"
+description = "Deterministic 3-way invoice and PO reconciliation engine"
 readme = "README.md"
 authors = [
     { name = "Siddhartha Sharma Togarcheti", email = "168441518+T-Siddhartha-Sharma@users.noreply.github.com" }
 ]
 requires-python = ">=3.14"
 dependencies = [
+    "psycopg[binary]>=3.3.11",
     "pydantic>=2.14.4",
 ]
 
